@@ -1,0 +1,1 @@
+Notre projet est de visualiser de manière intéressante la consommation énergétique engendrée par les 100 streamers français les plus populaires (ayant le plus de viewers en moyenne).
