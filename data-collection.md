@@ -11,8 +11,8 @@ Les noms sont disponibles sur [ce fichier](https://github.com/ThomasRanvier/twit
 ## Seconde étape, corréler les noms de chaînes à leur id
 
 Twitch attribue un identifiant unique à chaque chaîne et nous avons besoin de récupérer ce dernier pour nos futures requêtes.
-Nous avons pour cela créé un [script python](https://github.com/ThomasRanvier/twitch_consumption/scripts/extract_id.py) permettant de récupérer l'identifiant de chaque chaîne.
-Les identifiants sont automatiquement corrélés au nom au sein de [ce fichier](https://github.com/ThomasRanvier/twitch_consumption/data/name_id.csv).
+Nous avons pour cela créé un [script python](https://github.com/ThomasRanvier/twitch_consumption/blob/master/scripts/extract_id.py) permettant de récupérer l'identifiant de chaque chaîne.
+Les identifiants sont automatiquement corrélés au nom au sein de [ce fichier](https://github.com/ThomasRanvier/twitch_consumption/blob/master/data/name_id.csv).
 
 ## Dernière étape, récupérer les informations sur une semaine
 
