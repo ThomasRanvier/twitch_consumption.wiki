@@ -2,7 +2,7 @@ Notre projet est de visualiser de manière intéressante la consommation énerg�
 
 ### Etapes
 * [collection des données](https://github.com/ThomasRanvier/twitch_consumption/wiki/data-collection)
-* analyse des données
+* [analyse des données](https://github.com/ThomasRanvier/twitch_consumption/wiki/Data-analysis)
 * ébauches de visualisations
 * conception de la visualisation finale
 * développement de la visualisation finale
