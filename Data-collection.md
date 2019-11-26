@@ -16,4 +16,10 @@ Les identifiants sont automatiquement corrélés au nom au sein de [ce fichier](
 
 ## Dernière étape, récupérer les informations sur une semaine
 
-Pour cette étape nous allons créer un script et le laisser tourner pour une semaine.
+Pour cette étape nous avons créé un script qui récupère les informations sur les 100 streamers de notre liste, nous allons le laisser tourner tous les quarts d'heure sur une semaine.
+
+Le script est disponible [ici](https://github.com/ThomasRanvier/twitch_consumption/blob/master/scripts/collect_data.py).
+
+Il permet d'extraire les données et de les ajouter à un fichier csv qui est nommé en fonction du moment d’exécution du script, vous pouvez observer un exemple des informations extraites [ici](https://github.com/ThomasRanvier/twitch_consumption/blob/master/data/collected_data/2019_11_26-11_19_31.csv).
+
+Il ne nous manque à l'heure actuelle qu'une VM qui nous permettra d'exécuter automatiquement ce script tous les quarts d'heures sur une semaine.
