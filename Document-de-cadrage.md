@@ -48,3 +48,5 @@ Pour ce début de projet nous avons réparti les rôles de cette manière :
 ## Scan des esquisses finales
 
 Nous avons créé différentes visualisations sur papier que vous pouvez trouver [ici](https://github.com/ThomasRanvier/twitch_consumption/wiki/3.-Sketches).
+
+Nous avons aussi commencer le travail de conception de notre visualisation [ici](https://github.com/ThomasRanvier/twitch_consumption/wiki/4.-Conception).
