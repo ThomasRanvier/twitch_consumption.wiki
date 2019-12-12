@@ -31,11 +31,9 @@ Nous avons aussi procédé à une [analyse de ces données](https://github.com/T
 
 Il existe différents sites permettant de visualiser des données extraites à partir de l'API de Twitch.
 
-* [Twitch tracker](https://twitchtracker.com/)
-* [Sully gnome](https://sullygnome.com/)
-* [Twitch stats](https://twitchstats.net/)
-
-Ces sites présentent de nombreuses visualisations d'un point de vue mondial.
+* Le site [Twitch tracker](https://twitchtracker.com/) offre de nombreuses visualisation très intéressantes. On peut globalement y trouver n'importe quelle visualisation voulue. Une critique négative que l'on pourrait faire est l'absence d'historique, on doit se contenter des graphes existants et on ne peut pas accéder à des visualisations sur des données passées.
+* Le site [Sully gnome](https://sullygnome.com/) offre également de nombreuses visualisations. Le site dans on ensemble est moins attrayant mais permet de visualiser n'importe quel graphe sur la plage de temps choisie.
+* Le site [Twitch stats](https://twitchstats.net/) est beaucoup moins attrayant que les deux sites du dessus et offre peu de possibilités de visualisations.
 
 ## Organisation
 
