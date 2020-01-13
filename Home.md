@@ -7,7 +7,7 @@ Vous pouvez accéder à la visualisation [ici](https://thomasranvier.github.io/t
 * [analyse des données](https://github.com/ThomasRanvier/twitch_consumption/wiki/2.-data-analysis)
 * [ébauches de visualisations](https://github.com/ThomasRanvier/twitch_consumption/wiki/3.-Sketches)
 * [conception de la visualisation finale](https://github.com/ThomasRanvier/twitch_consumption/wiki/4.-Conception)
-* développement de la visualisation finale
+* [développement de la visualisation finale](https://github.com/ThomasRanvier/twitch_consumption/wiki/5.-Development)
 
 ### Lexique
 * Streamer : Diffuseur de contenu
